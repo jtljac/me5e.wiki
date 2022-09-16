@@ -4,10 +4,10 @@ Please note that the idea for this is ~~stolen~~ *graciously borrowed* from the 
 
 TODO:
 * For Users
- * How Effects works
+  * How Effects works
 * For Developers
- * Adding Rules to an actor
- * Available types
- * Creating new rules
- * Predicates
- * How it works behind the scenes
+  * Adding Rules to an actor
+  * Available types
+  * Creating new rules
+  * Predicates
+  * How it works behind the scenes
