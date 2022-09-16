@@ -9,9 +9,9 @@ Modifiers provide an interface for adding the result of a formula to a character
 
 TODO:
 * User Guide
- * Where to find them
- * How to add them manually
+  * Where to find them
+  * How to add them manually
 * Developer Guide
- * Classes
- * Adding, removing, updating
- * How it works internally
+  * Classes
+  * Adding, removing, updating
+  * How it works internally
